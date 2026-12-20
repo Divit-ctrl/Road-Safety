@@ -1,0 +1,10 @@
+node_modules/
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pt
+backend/uploads/*
+backend/reports/*
+ai-service/processed/*
+frontend/dist/
