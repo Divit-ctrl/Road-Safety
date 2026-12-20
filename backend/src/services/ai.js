@@ -1,0 +1,1 @@
+export async function aiRequest(path,options={}){const base=process.env.AI_SERVICE_URL||'http://127.0.0.1:8000';const response=await fetch(`${base}${path}`,{...options,headers:{...(options.headers||{})}});if(!response.ok){const body=await response.text();throw new Error(`AI service ${response.status}: ${body.slice(0,500)}`);}return response.json();}
